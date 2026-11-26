@@ -102,7 +102,7 @@
   id: ImpairedMobility
   name: trait-impaired-mobility-name
   description: trait-impaired-mobility-desc
-  traitGear: OffsetCane
+  traitGear: VehicleWheelchairFolded
   category: Disabilities
   components:
     - type: ImpairedMobility
